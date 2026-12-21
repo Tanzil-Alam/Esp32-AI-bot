@@ -57,7 +57,7 @@ The hardest part was taming mechanical switch bounce and accidental multi-trigge
 
 # Demo
 
-`https://www.youtube.com/watch?v=HUmocSI1BUQ`
+https://www.youtube.com/watch?v=HUmocSI1BUQ
 
 # Image
 
