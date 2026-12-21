@@ -49,7 +49,7 @@ The idea started from wanting a pocket-sized AI check-in device that skips phone
 
 # AI Usage
 
-AI helped iterate on the button state machine, debounce timing, JSON payload structure, word-wrapping math, and code cleanup across revisions. Hardware wiring, OLED contrast checks, and final flash/runtime testing were verified directly on the ESP32.
+For Bug Fixing. You can check AI time in my hackatime.
 
 # Struggles
 
@@ -57,11 +57,11 @@ The hardest part was taming mechanical switch bounce and accidental multi-trigge
 
 # Demo
 
-`https://your-deployment-link.example.com`
+`https://www.youtube.com/watch?v=HUmocSI1BUQ`
 
 # Image
 
-![Pocket AI OLED interface screenshot](screenshot.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/79bee5c1-cec0-45ef-918c-a44017998e7a" />
 
 # Thank you
 
