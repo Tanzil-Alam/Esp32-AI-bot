@@ -20,7 +20,7 @@ Pocket AI is a compact ESP32 handheld assistant that turns a 128x32 OLED display
 * 30-pin ESP32 DevKit microcontroller
 * 0.91-inch SSD1306 I2C OLED display (128x32, address `0x3C`)
 * 3 tactile push buttons
-* Jumper wires and breadboard (or custom enclosure)
+* Jumper wires and breadboard
 * USB cable and 5V power source
 
 # Connection
@@ -38,7 +38,7 @@ Pocket AI is a compact ESP32 handheld assistant that turns a 128x32 OLED display
 
 1. Install **Arduino IDE** and add ESP32 board support via Boards Manager.
 2. Install **Adafruit GFX Library**, **Adafruit SSD1306**, and **ArduinoJson** from the Library Manager.
-3. Download or clone the repository, then open the `.ino` sketch.
+3. Download or clone the repository, then open `firmware/main/main.ino`.
 4. Set `WIFI_SSID`, `WIFI_PASS`, and `API_KEY` at the top of the file.
 5. Select your ESP32 DevKit board and COM port, then click **Upload**.
 6. To update later, pull the latest changes (`git pull`), re-check your Wi-Fi and API key constants, and re-upload.
